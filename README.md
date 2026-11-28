@@ -26,5 +26,5 @@ Portfolio personale sviluppato per presentare il mio percorso, lo stack tecnico 
 
 1. **Clona il repository**
    ```bash
-   git clone [https://github.com/GozziManuel](https://github.com/GozziManuel)
+   git clone [https://github.com/GozziManuel/gozzi-manuel-portfolio](https://github.com/GozziManuel/gozzi-manuel-portfolio)
    cd portfolio
